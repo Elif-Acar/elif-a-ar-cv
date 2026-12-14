@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elif Açar</title>
+<meta name="description" content="Elif Açar – kişisel site ve özgeçmiş">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f3f5f7;
+    --ink: #14213d;
+    --muted: #4b5870;
+    --line: #cfd6e0;
+    --accent: #1f4fd8;
+    --mark: #ffd24a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1626;
+      --ink: #eef1f7;
+      --muted: #a4afc4;
+      --line: #28344d;
+      --accent: #8fb0ff;
+      --mark: #ffd24a;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 1.125rem;
+    line-height: 1.7;
+  }
+  main { max-width: 46rem; margin: 0 auto; padding: 4rem 1.5rem 3rem; }
+  h1, h2, h3, .btn, nav a {
+    font-family: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+  }
+  h1 {
+    font-size: clamp(3rem, 11vw, 5.5rem);
+    line-height: 0.95;
+    margin: 0 0 1rem;
+    letter-spacing: -0.03em;
+    background: linear-gradient(transparent 62%, var(--mark) 62%, var(--mark) 92%, transparent 92%);
+    display: inline;
+    box-decoration-break: clone;
+  }
+  .role { margin: 1.5rem 0 0.5rem; font-size: 1.35rem; color: var(--muted); }
+  nav { display: flex; flex-wrap: wrap; gap: 1.25rem; margin: 2rem 0 3.5rem; }
+  nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--line); padding-bottom: 2px; font-weight: 500; }
+  nav a:hover, nav a:focus-visible { border-color: var(--accent); }
+  a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  section { padding: 2.5rem 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 1.75rem; margin: 0 0 1rem; letter-spacing: -0.01em; }
+  h3 { font-size: 1.15rem; margin: 0; }
+  .item { margin-bottom: 1.75rem; }
+  .meta { color: var(--muted); font-size: 0.95rem; margin: 0.15rem 0 0.4rem; }
+  .skills { display: flex; flex-wrap: wrap; gap: 0.6rem; padding: 0; margin: 0; list-style: none; }
+  .skills li { border: 1px solid var(--line); padding: 0.25rem 0.8rem; border-radius: 999px; font-size: 1rem; }
+  .btn {
+    display: inline-block; background: var(--accent); color: #fff; padding: 0.7rem 1.4rem;
+    border-radius: 6px; text-decoration: none; font-weight: 700;
+  }
+  @media (prefers-color-scheme: dark) { .btn { color: #0f1626; } }
+  .btn:hover { filter: brightness(1.1); }
+  a { color: var(--accent); }
+  footer { color: var(--muted); font-size: 0.9rem; padding-top: 2rem; border-top: 1px solid var(--line); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Elif Açar</h1>
+    <p class="role">[Mesleğin / unvanın] · [Şehir]</p>
+    <nav aria-label="Bölümler">
+      <a href="#hakkimda">Hakkımda</a>
+      <a href="#deneyim">Deneyim</a>
+      <a href="#egitim">Eğitim</a>
+      <a href="#beceriler">Beceriler</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+  </header>
+
+  <section id="hakkimda">
+    <h2>Hakkımda</h2>
+    <p>[Kendini 2–3 cümleyle tanıt: ne yapıyorsun, neye ilgi duyuyorsun, neler arıyorsun.]</p>
+    <p><a class="btn" href="cv.pdf" download>CV'mi indir (PDF)</a></p>
+  </section>
+
+  <section id="deneyim">
+    <h2>Deneyim</h2>
+    <div class="item">
+      <h3>[Pozisyon], [Şirket]</h3>
+      <p class="meta">[Başlangıç] – [Bitiş]</p>
+      <p>[Yaptığın işi ve sonuçlarını bir iki cümleyle yaz.]</p>
+    </div>
+    <div class="item">
+      <h3>[Pozisyon], [Şirket]</h3>
+      <p class="meta">[Başlangıç] – [Bitiş]</p>
+      <p>[Yaptığın işi ve sonuçlarını bir iki cümleyle yaz.]</p>
+    </div>
+  </section>
+
+  <section id="egitim">
+    <h2>Eğitim</h2>
+    <div class="item">
+      <h3>[Bölüm], [Üniversite]</h3>
+      <p class="meta">[Başlangıç] – [Bitiş]</p>
+    </div>
+  </section>
+
+  <section id="beceriler">
+    <h2>Beceriler</h2>
+    <ul class="skills">
+      <li>[Beceri 1]</li>
+      <li>[Beceri 2]</li>
+      <li>[Beceri 3]</li>
+      <li>[Beceri 4]</li>
+    </ul>
+  </section>
+
+  <section id="iletisim">
+    <h2>İletişim</h2>
+    <p>E-posta: <a href="mailto:ornek@eposta.com">ornek@eposta.com</a></p>
+    <p>GitHub: <a href="https://github.com/KULLANICI-ADIN">github.com/KULLANICI-ADIN</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/KULLANICI-ADIN">linkedin.com/in/KULLANICI-ADIN</a></p>
+  </section>
+
+  <footer>© 2026 Elif Açar</footer>
+</main>
+</body>
+</html>
